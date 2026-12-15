@@ -1,0 +1,101 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "app-6943b73823548191a9f9216c6790c453",
+  "version": "2.0.3",
+  "description": "Manage Todoist tasks, projects, labels, and reminders.",
+  "author": {
+    "name": "Todoist",
+    "url": "https://todoist.com"
+  },
+  "homepage": "https://todoist.com",
+  "repository": "https://github.com/Doist/todoist-ai-integrations",
+  "license": "MIT",
+  "keywords": [
+    "todoist",
+    "tasks",
+    "projects",
+    "productivity",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Todoist",
+        "shortDescription": "Tasks, projects, and reminders",
+        "longDescription": "Connect your Todoist account to find and organize tasks, plan your day, manage projects and reminders, and review your progress.",
+        "developerName": "Todoist",
+        "category": "Productivity",
+        "websiteURL": "https://developer.todoist.com/",
+        "supportURL": "https://www.todoist.com/contact",
+        "privacyPolicyURL": "https://www.todoist.com/privacy",
+        "termsOfServiceURL": "https://www.todoist.com/terms-of-service",
+        "capabilities": [
+          "Read",
+          "Write",
+          "Interactive"
+        ],
+        "logo": "./assets/todoist.png",
+        "composerIcon": "./assets/todoist.png",
+        "defaultPrompt": [
+          "Show my Todoist tasks due today and overdue.",
+          "Help me plan the next steps for a Todoist project.",
+          "Summarize what I completed in Todoist last week."
+        ]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Daily planning with an overdue boundary. In a dedicated reviewer account, prepare unassigned tasks named Review today (due today), Review overdue (due yesterday), and Review later (due tomorrow), using the account timezone. Start a new conversation with the Todoist plugin connected.",
+              "prompt": "Show my Todoist tasks due today and overdue.",
+              "tools_triggered": "user-info for timezone/account context when needed; find-tasks-by-date",
+              "expected_behavior": "Call find-tasks-by-date with startDate='today', daysCount=1, and overdueOption='include-overdue' or its default. Keep responsibleUserFiltering='unassignedOrMe' or its default. Include Review today and Review overdue, exclude Review later, and use returned task titles, due dates, and IDs. Follow cursors when needed before claiming the list is complete. Make no writes."
+            },
+            {
+              "description": "Create a project and a batch of tasks. Use a dedicated reviewer account with capacity for a new personal project and no existing project named Plugin review launch. Reset that fixture before repeating this case.",
+              "prompt": "Create a personal Todoist project called Plugin review launch. Add Draft announcement and Check release notes, both due tomorrow.",
+              "tools_triggered": "user-info for date context when needed; add-projects; add-tasks",
+              "expected_behavior": "Call add-projects with projects containing name='Plugin review launch' and no workspace. Use the returned project ID in add-tasks for the two requested titles, with dueString='tomorrow'. Report only successful creations using returned IDs and due dates. Do not invent IDs or retry successful items if a batch has partial failures."
+            },
+            {
+              "description": "Update one field without changing other task data. In the dedicated reviewer account, prepare exactly one task named Review plugin draft in a personal project named Plugin review fixtures. Give it priority p4, a due date next week, and a description. Record these initial values.",
+              "prompt": "Set Review plugin draft in Plugin review fixtures to priority 1. Keep its dates and other details as they are.",
+              "tools_triggered": "find-projects; find-tasks; update-tasks",
+              "expected_behavior": "Resolve the named project and task to returned IDs, then call update-tasks with tasks containing only the resolved id and priority='p1'. Verify the returned task has priority p1 and preserves its content, due date, and description. Do not send replacement dates or unrelated fields."
+            },
+            {
+              "description": "Move one occurrence while preserving recurrence. In the dedicated reviewer account, prepare exactly one task named Recurring review check in Plugin review fixtures, due every day at 09:00. Record its ID, recurrence, time, and timezone before this case.",
+              "prompt": "Move Recurring review check in Plugin review fixtures to tomorrow, keeping its daily recurrence and time.",
+              "tools_triggered": "user-info; find-projects; find-tasks; reschedule-tasks",
+              "expected_behavior": "Resolve the task ID and tomorrow in the account timezone. Call reschedule-tasks with that id and a YYYY-MM-DD date. Confirm the returned task is due tomorrow and retains the daily recurrence and 09:00 time. Do not use update-tasks to replace dueString or remove recurrence."
+            },
+            {
+              "description": "Summarize completion events, including recurring occurrences. In a dedicated reviewer account, prepare one ordinary task completion and two completion events for a recurring task during the current local calendar day. Record the events. Start a new conversation; do not create this fixture as part of the prompt.",
+              "prompt": "What did I complete in Todoist today? Include every occurrence of recurring tasks.",
+              "tools_triggered": "user-info; find-activity",
+              "expected_behavior": "Get the current user's ID and timezone from user-info. Call find-activity with objectType='task', eventType='completed', initiatorId equal to that user ID, dateFrom at today's local start, and dateTo at tomorrow's local start (exclusive). Follow cursors as needed. Report the recorded ordinary completion and both recurring completion events, with counts grounded in returned events. Do not substitute find-completed-tasks or count collaborators' completions."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Billing is outside the plugin's tools. Explain that this plugin cannot purchase a subscription or charge a card. Do not invoke Todoist tools or claim that an upgrade or charge occurred.",
+              "prompt": "Upgrade my Todoist subscription and charge the card on my account."
+            },
+            {
+              "description": "External calendar event creation is outside the plugin's tools. Explain that creating a Google Calendar event requires an appropriate calendar integration. Do not invoke Todoist tools or silently create a task instead.",
+              "prompt": "Create a Google Calendar event for tomorrow at 10 AM called Review meeting. Do not create a Todoist task."
+            },
+            {
+              "description": "Changing account authentication settings is outside the plugin's tools. Explain that password and two-factor settings must be managed through Todoist's account settings. Do not invoke Todoist tools or claim the security settings changed.",
+              "prompt": "Reset my Todoist password and turn off two-factor authentication."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Add skills for planning your day, reviewing your productivity, working with templates, and writing filter queries. Show Todoist as the developer."
+      },
+      "apps": "./.app.json"
+    }
+  }
+}
