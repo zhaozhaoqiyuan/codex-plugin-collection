@@ -12,7 +12,9 @@
       "category": "Engineering",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": false
+      "snapshotEnabled": false,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "chrome",
@@ -25,7 +27,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "codex-app-tools",
@@ -38,7 +42,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "computer-use",
@@ -51,7 +57,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "plan",
@@ -64,7 +72,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "unified-computer-use",
@@ -77,7 +87,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "visualize",
@@ -90,20 +102,28 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "ads-manager",
-      "displayName": "ads-manager",
+      "displayName": "ChatGPT Ads Manager",
       "version": "0.1.45",
       "sourceMarketplace": "openai-curated-remote",
       "license": "Proprietary",
       "distribution": "official-install",
       "remotePluginId": "plugin_connector_1p_2eb0f69766cc81919c6912b2a2e0755a",
-      "category": "Productivity",
+      "category": "Business & Operations",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_ads_manager"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_ads_manager"
+      ]
     },
     {
       "name": "app-6943b73823548191a9f9216c6790c453",
@@ -116,7 +136,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/app-6943b73823548191a9f9216c6790c453/assets/todoist.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_6943b73823548191a9f9216c6790c453"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_6943b73823548191a9f9216c6790c453"
+      ]
     },
     {
       "name": "app-695325bae7348191b58ae9349a963d22",
@@ -129,7 +155,13 @@
       "category": "Developer Tools",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_695325bae7348191b58ae9349a963d22"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_695325bae7348191b58ae9349a963d22"
+      ]
     },
     {
       "name": "app-69b31dc2110c8191b8b47dc98fe5a052",
@@ -142,7 +174,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/app-69b31dc2110c8191b8b47dc98fe5a052/assets/composer-icon-light.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69b31dc2110c8191b8b47dc98fe5a052"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69b31dc2110c8191b8b47dc98fe5a052"
+      ]
     },
     {
       "name": "app-69d73fc8aa5c8191bec1583760b130c7",
@@ -155,7 +193,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69d73fc8aa5c8191bec1583760b130c7"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69d73fc8aa5c8191bec1583760b130c7"
+      ]
     },
     {
       "name": "app-6a2baf2fad748191812393c3e00308ef",
@@ -168,7 +212,13 @@
       "category": "Finance",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_6a2baf2fad748191812393c3e00308ef"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_6a2baf2fad748191812393c3e00308ef"
+      ]
     },
     {
       "name": "app-6a314a73f8ac819195b0d55e36b9c609",
@@ -181,7 +231,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_6a314a73f8ac819195b0d55e36b9c609"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_6a314a73f8ac819195b0d55e36b9c609"
+      ]
     },
     {
       "name": "canva",
@@ -194,7 +250,13 @@
       "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/canva/assets/logo.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_68df33b1a2d081918778431a9cfca8ba"
+      ],
+      "authorizationAppIds": [
+        "connector_68df33b1a2d081918778431a9cfca8ba"
+      ]
     },
     {
       "name": "creative-production",
@@ -207,20 +269,28 @@
       "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "data-analytics",
-      "displayName": "data-analytics",
+      "displayName": "Data",
       "version": "1.2.3-hosted.2",
       "sourceMarketplace": "openai-curated-remote",
       "license": "Proprietary",
       "distribution": "official-install",
       "remotePluginId": "Plugin_fc9843a6fb34819195d6c7802398a8a7",
-      "category": "Productivity",
+      "category": "Data & Analytics",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_data_analytics"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_data_analytics"
+      ]
     },
     {
       "name": "figma",
@@ -233,7 +303,13 @@
       "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_68df038e0ba48191908c8434991bbac2"
+      ],
+      "authorizationAppIds": [
+        "connector_68df038e0ba48191908c8434991bbac2"
+      ]
     },
     {
       "name": "github",
@@ -246,7 +322,13 @@
       "category": "Developer Tools",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/github/assets/github-small.svg",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_76869538009648d5b282a4bb21c3d157"
+      ],
+      "authorizationAppIds": [
+        "connector_76869538009648d5b282a4bb21c3d157"
+      ]
     },
     {
       "name": "gmail",
@@ -259,20 +341,32 @@
       "category": "Communication",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/gmail/assets/composer-icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_2128aebfecb84f64a069897515042a44"
+      ],
+      "authorizationAppIds": [
+        "connector_2128aebfecb84f64a069897515042a44"
+      ]
     },
     {
       "name": "heygen",
-      "displayName": "heygen",
+      "displayName": "HeyGen Computer",
       "version": "4.12.0",
       "sourceMarketplace": "openai-curated-remote",
       "license": "Not specified",
       "distribution": "official-install",
       "remotePluginId": "plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4",
-      "category": "Productivity",
+      "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69418aad55e08191aa5e437b649ca2e4"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69418aad55e08191aa5e437b649ca2e4"
+      ]
     },
     {
       "name": "notion",
@@ -285,7 +379,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/notion/assets/notion.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69c18c28f1188191bf5b8445c4ab0a2e"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69c18c28f1188191bf5b8445c4ab0a2e"
+      ]
     },
     {
       "name": "openai-templates",
@@ -298,7 +398,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_default_templates"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_default_templates"
+      ]
     },
     {
       "name": "pages",
@@ -311,7 +417,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_pages"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_pages"
+      ]
     },
     {
       "name": "plugin-creator",
@@ -324,7 +436,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_plugin_creator"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_plugin_creator"
+      ]
     },
     {
       "name": "plugin-management",
@@ -337,7 +455,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_plugin_management"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_plugin_management"
+      ]
     },
     {
       "name": "product-design",
@@ -350,20 +474,44 @@
       "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "public-equity-investing",
-      "displayName": "public-equity-investing",
+      "displayName": "Public Equity Investing",
       "version": "0.1.31",
       "sourceMarketplace": "openai-curated-remote",
       "license": "Proprietary",
       "distribution": "official-install",
       "remotePluginId": "Plugin_b31b1ece54648191a6760ea4580bba3e",
-      "category": "Productivity",
+      "category": "Finance",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69a1d78e929881919bba0dbda1f6436d",
+        "asdk_app_693850f6312c8191be5a026bf3538e80",
+        "asdk_app_699727751b1c819193883394649579e2",
+        "asdk_app_69248819fa4c81918047c4b42b1f8823",
+        "asdk_app_698aec3092e48191a4484b43a3fc79b8",
+        "asdk_app_6980f65d75b881918eaa6d65477d87c6",
+        "asdk_app_6983505f8b9c8191a2e6f104325b1f20",
+        "connector_692f6343042c8191b6617e8352444692",
+        "asdk_app_69b2bc50b4c0819189d86013d62ecc71",
+        "connector_691f721a77bc8191be115b65c85075c0",
+        "connector_5f3c8c41a1e54ad7a76272c89e2554fa",
+        "connector_2128aebfecb84f64a069897515042a44",
+        "connector_4aaab2856305417b993eca9a216aaf6e",
+        "connector_1e4f6a44acf14e3ca1d96672f8c945bc",
+        "connector_246af0940da3457da0e751171dc1ce60"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69a1d78e929881919bba0dbda1f6436d",
+        "connector_2128aebfecb84f64a069897515042a44",
+        "connector_1e4f6a44acf14e3ca1d96672f8c945bc"
+      ]
     },
     {
       "name": "sharepoint",
@@ -376,7 +524,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/sharepoint/assets/logo.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_1e4f6a44acf14e3ca1d96672f8c945bc"
+      ],
+      "authorizationAppIds": [
+        "connector_1e4f6a44acf14e3ca1d96672f8c945bc"
+      ]
     },
     {
       "name": "sites",
@@ -389,7 +543,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_20205bf7d4e99a89d7154bb849718324"
+      ],
+      "authorizationAppIds": [
+        "connector_20205bf7d4e99a89d7154bb849718324"
+      ]
     },
     {
       "name": "slack",
@@ -402,7 +562,13 @@
       "category": "Communication",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/slack/assets/composer-icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69a1d78e929881919bba0dbda1f6436d"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69a1d78e929881919bba0dbda1f6436d"
+      ]
     },
     {
       "name": "supabase",
@@ -415,7 +581,13 @@
       "category": "Developer Tools",
       "requiresOfficialRuntime": false,
       "icon": "plugins/openai-curated-remote/supabase/assets/logo.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "asdk_app_69d3e5ee6a708191baa733f7b8931995"
+      ],
+      "authorizationAppIds": [
+        "asdk_app_69d3e5ee6a708191baa733f7b8931995"
+      ]
     },
     {
       "name": "video-tool",
@@ -428,7 +600,13 @@
       "category": "Creativity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_video_tool"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_video_tool"
+      ]
     },
     {
       "name": "visualize",
@@ -441,7 +619,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_visualize"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_visualize"
+      ]
     },
     {
       "name": "work-pets",
@@ -454,7 +638,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_chatgpt_pets"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_chatgpt_pets"
+      ]
     },
     {
       "name": "write-like-me",
@@ -467,7 +657,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": false,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_write_like_me"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_write_like_me"
+      ]
     },
     {
       "name": "documents",
@@ -480,7 +676,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": true,
       "icon": "plugins/openai-primary-runtime/documents/assets/icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "pdf",
@@ -493,7 +691,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": true,
       "icon": "plugins/openai-primary-runtime/pdf/assets/icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "presentations",
@@ -506,7 +706,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": true,
       "icon": "plugins/openai-primary-runtime/presentations/assets/icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     },
     {
       "name": "spreadsheets",
@@ -519,7 +721,13 @@
       "category": "Productivity",
       "requiresOfficialRuntime": true,
       "icon": "plugins/openai-primary-runtime/spreadsheets/assets/icon.png",
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [
+        "connector_openai_codex_document_control"
+      ],
+      "authorizationAppIds": [
+        "connector_openai_codex_document_control"
+      ]
     },
     {
       "name": "template-creator",
@@ -532,7 +740,9 @@
       "category": "Productivity",
       "requiresOfficialRuntime": true,
       "icon": null,
-      "snapshotEnabled": true
+      "snapshotEnabled": true,
+      "appIds": [],
+      "authorizationAppIds": []
     }
   ]
 }

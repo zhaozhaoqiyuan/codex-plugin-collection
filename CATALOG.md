@@ -11,7 +11,7 @@
 | 官方安装后显示 | **Plan**<br>`plan@openai-bundled` | 0.44.1 | 官方桌面客户端提供 | Not specified |
 | 官方安装后显示 | **unified-computer-use**<br>`unified-computer-use@openai-bundled` | 26.1212.21740 | 官方桌面客户端提供 | Not specified |
 | 官方安装后显示 | **Visualize**<br>`visualize@openai-bundled` | 1.0.132 | 官方桌面客户端提供 | Proprietary |
-| 官方安装后显示 | **ads-manager**<br>`ads-manager@openai-curated-remote` | 0.1.45 | 官方目录重新安装 | Proprietary |
+| 官方安装后显示 | **ChatGPT Ads Manager**<br>`ads-manager@openai-curated-remote` | 0.1.45 | 官方目录重新安装 | Proprietary |
 | <img src="plugins/openai-curated-remote/app-6943b73823548191a9f9216c6790c453/assets/todoist.png" width="28" height="28" alt="Todoist"> | **Todoist**<br>`app-6943b73823548191a9f9216c6790c453@openai-curated-remote` | 2.0.3 | 仓库内完整插件包 | MIT |
 | 官方安装后显示 | **TinyFish**<br>`app-695325bae7348191b58ae9349a963d22@openai-curated-remote` | 3.0.1 | 官方目录重新安装 | Not specified |
 | <img src="plugins/openai-curated-remote/app-69b31dc2110c8191b8b47dc98fe5a052/assets/composer-icon-light.png" width="28" height="28" alt="Dropbox"> | **Dropbox**<br>`app-69b31dc2110c8191b8b47dc98fe5a052@openai-curated-remote` | 6.1.0 | 仓库内完整插件包 | Apache-2.0 |
@@ -20,18 +20,18 @@
 | 官方安装后显示 | **Firecrawl**<br>`app-6a314a73f8ac819195b0d55e36b9c609@openai-curated-remote` | 2.13.0 | 官方目录重新安装 | Not specified |
 | <img src="plugins/openai-curated-remote/canva/assets/logo.png" width="28" height="28" alt="Canva"> | **Canva**<br>`canva@openai-curated-remote` | 17.0.5 | 仓库内完整插件包 | Apache-2.0 |
 | 官方安装后显示 | **Creative Production**<br>`creative-production@openai-curated-remote` | 0.1.25 | 官方目录重新安装 | Proprietary |
-| 官方安装后显示 | **data-analytics**<br>`data-analytics@openai-curated-remote` | 1.2.3-hosted.2 | 官方目录重新安装 | Proprietary |
+| 官方安装后显示 | **Data**<br>`data-analytics@openai-curated-remote` | 1.2.3-hosted.2 | 官方目录重新安装 | Proprietary |
 | 官方安装后显示 | **Figma**<br>`figma@openai-curated-remote` | 26.0.0 | 官方目录重新安装 | Not specified |
 | <img src="plugins/openai-curated-remote/github/assets/github-small.svg" width="28" height="28" alt="GitHub"> | **GitHub**<br>`github@openai-curated-remote` | 0.1.13-77c10e110b37 | 仓库内完整插件包 | MIT |
 | <img src="plugins/openai-curated-remote/gmail/assets/composer-icon.png" width="28" height="28" alt="Gmail"> | **Gmail**<br>`gmail@openai-curated-remote` | 0.1.10 | 仓库内完整插件包 | MIT |
-| 官方安装后显示 | **heygen**<br>`heygen@openai-curated-remote` | 4.12.0 | 官方目录重新安装 | Not specified |
+| 官方安装后显示 | **HeyGen Computer**<br>`heygen@openai-curated-remote` | 4.12.0 | 官方目录重新安装 | Not specified |
 | <img src="plugins/openai-curated-remote/notion/assets/notion.png" width="28" height="28" alt="Notion"> | **Notion**<br>`notion@openai-curated-remote` | 3.0.9 | 仓库内完整插件包 | MIT |
 | 官方安装后显示 | **Default templates**<br>`openai-templates@openai-curated-remote` | 0.1.1 | 官方目录重新安装 | Proprietary |
 | 官方安装后显示 | **Pages**<br>`pages@openai-curated-remote` | 0.1.47 | 官方目录重新安装 | Proprietary |
 | 官方安装后显示 | **Plugin Creator**<br>`plugin-creator@openai-curated-remote` | 0.1.28 | 官方目录重新安装 | Proprietary |
 | 官方安装后显示 | **Plugin Management**<br>`plugin-management@openai-curated-remote` | 0.1.0 | 官方目录重新安装 | Proprietary |
 | 官方安装后显示 | **Product Design**<br>`product-design@openai-curated-remote` | 0.1.57 | 官方目录重新安装 | Proprietary |
-| 官方安装后显示 | **public-equity-investing**<br>`public-equity-investing@openai-curated-remote` | 0.1.31 | 官方目录重新安装 | Proprietary |
+| 官方安装后显示 | **Public Equity Investing**<br>`public-equity-investing@openai-curated-remote` | 0.1.31 | 官方目录重新安装 | Proprietary |
 | <img src="plugins/openai-curated-remote/sharepoint/assets/logo.png" width="28" height="28" alt="SharePoint"> | **SharePoint**<br>`sharepoint@openai-curated-remote` | 0.1.8 | 仓库内完整插件包 | MIT |
 | 官方安装后显示 | **Sites**<br>`sites@openai-curated-remote` | 1.1.7 | 官方目录重新安装 | Proprietary |
 | <img src="plugins/openai-curated-remote/slack/assets/composer-icon.png" width="28" height="28" alt="Slack"> | **Slack**<br>`slack@openai-curated-remote` | 0.1.8 | 仓库内完整插件包 | MIT |

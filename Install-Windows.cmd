@@ -7,7 +7,7 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-python scripts\install.py %*
+python scripts\install.py --authorize %*
 set "INSTALL_RESULT=%ERRORLEVEL%"
 echo.
 pause

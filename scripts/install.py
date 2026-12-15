@@ -17,6 +17,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--mode', choices=['all', 'bundled'], default='all')
     parser.add_argument('--preview', action='store_true', help='Show commands without making changes')
+    parser.add_argument('--authorize', action='store_true', help='After installation, open official connection pages sequentially')
     parser.add_argument('--plugin', action='append', help='Install only this exact original technical name (repeatable)')
     parser.add_argument('--timeout', type=int, default=90, help='Seconds allowed per Codex command')
     parser.add_argument('--report', type=Path, help='Save the installation report at this path')
@@ -35,6 +36,12 @@ def main():
     codex = shutil.which('codex')
     if not codex and not args.preview:
         raise SystemExit('Codex CLI is missing from PATH. Install it with: npm install -g @openai/codex')
+    if args.authorize and args.mode == 'all' and not args.preview:
+        login = subprocess.run([codex, 'login', 'status'], capture_output=True, timeout=args.timeout)
+        if login.returncode != 0:
+            print('Sign in to Codex first; its official login opens in your browser.', flush=True)
+            if subprocess.run([codex, 'login']).returncode != 0:
+                raise SystemExit('Codex login did not complete. Run again after signing in.')
     results = []
 
     def run(arguments):
@@ -84,6 +91,14 @@ def main():
     print(f'Installed: {installed}; failed: {failed}; manual/official desktop: {manual}')
     print('Report: ' + str(report))
     print('Service accounts still need their own login. Restart Codex and check the Plugins page.')
+    if args.authorize:
+        print('Starting sequential official connection setup...', flush=True)
+        auth_arguments = [sys.executable, str(ROOT / 'scripts/authorize.py')]
+        for name in args.plugin or []:
+            auth_arguments.extend(['--plugin', name])
+        auth_result = subprocess.run(auth_arguments, check=False)
+        if auth_result.returncode != 0:
+            return auth_result.returncode
     return 1 if failed else 0
 
 
